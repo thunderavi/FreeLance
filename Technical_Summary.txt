@@ -1,0 +1,29 @@
+TECHNICAL SUMMARY - GLOBAL SCHOOL INDIA | LEARNING RESOURCES BULLETIN
+Job ID: 3I25stfR6F9dv05k8lGd
+
+1. Implementation Overview
+- File: newsletter.html (8,283 bytes / 8.09 KB, well under the 50 KB limit)
+- Structure: Fluid, table-based HTML email using nested role="presentation" tables and semantic text elements (<h1>, <h2>, <p>).
+- Styling: Strictly inline CSS only. No external stylesheets, no <style> blocks, no JavaScript, no Flexbox, no CSS Grid, and no deprecated HTML tags.
+- Brand & Typography:
+  - Font stack: Arial, Helvetica, sans-serif
+  - Colours: Navy (#173B50), Teal (#087F79), Background (#F1F6F4), Body Text (#203C48), White (#FFFFFF), Divider (#D9E6E2)
+  - Sizes: Headline 28px bold, Section titles 21px bold, Body 16px / 22px line-height, CTA 15px bold (44px height, 6px border-radius), Footer 14px bold / 12px regular.
+- Layout & Assets:
+  - Centered 600px max-width white container with 24px inner padding and 20px section spacing.
+  - All 5 images (BRAND_ASSETS/logo.png, hero.jpg, reading.jpg, math.jpg, science.jpg) linked with relative paths and descriptive alt text.
+  - All 3 local CTA destinations (CTA_PAGES/reading.html, math.html, science.html) linked from the three resource sections.
+
+2. Compatibility & Testing Results
+- Browser Viewport Testing (Google Chrome Headless):
+  - Tested at 320px, 390px, 480px, 768px, and 1200px.
+  - All 5 images loaded cleanly, all 3 CTA links resolved to local files, and typography/spacing matched desktop_1440.png and mobile_390.png.
+  - Screenshots saved in EVIDENCE/ (browser_320px.png through browser_1200px.png).
+- Email Client Testing:
+  - Gmail: NOT_TESTED (no live email distribution or Gmail client test environment available).
+  - Outlook: NOT_TESTED (no live email distribution or Outlook client test environment available).
+  - Apple Mail: NOT_TESTED (no macOS/iOS Apple Mail client test environment available).
+
+3. Limitations & Notes
+- Local relative paths (BRAND_ASSETS/... and CTA_PAGES/...) are used for local preview as instructed. For live email delivery, image and CTA paths must be replaced with public HTTPS URLs.
+- Browser rendering does not substitute for live email-client testing in Gmail, Outlook, or Apple Mail.

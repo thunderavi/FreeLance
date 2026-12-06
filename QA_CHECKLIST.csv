@@ -1,0 +1,13 @@
+Test_ID,Environment_or_check,Expected,Actual,Status,Evidence,Timestamp
+Q01,Browser 320px,No overflow; images and links work; legible,Fluid layout rendered; all 5 images loaded; 3 CTA links verified,Pass,EVIDENCE/browser_320px.png,2026-12-06T21:11:34+05:30
+Q02,Browser 390px,No overflow; images and links work; legible,Fluid layout rendered; all 5 images loaded; 3 CTA links verified,Pass,EVIDENCE/browser_390px.png,2026-12-06T21:11:34+05:30
+Q03,Browser 480px,No overflow; images and links work; legible,Fluid layout rendered; all 5 images loaded; 3 CTA links verified,Pass,EVIDENCE/browser_480px.png,2026-12-06T21:11:34+05:30
+Q04,Browser 768px,No overflow; images and links work; legible,Centered 600px container; all 5 images loaded; 3 CTA links verified,Pass,EVIDENCE/browser_768px.png,2026-12-06T21:11:34+05:30
+Q05,Browser 1200px,No overflow; images and links work; legible,Centered 600px container; all 5 images loaded; 3 CTA links verified,Pass,EVIDENCE/browser_1200px.png,2026-12-06T21:11:34+05:30
+Q06,Gmail,Record actual rendering or NOT_TESTED with reason,No live email distribution or Gmail client test environment available,NOT_TESTED,N/A,2026-12-06T21:11:34+05:30
+Q07,Outlook,Record actual rendering or NOT_TESTED with reason,No live email distribution or Outlook client test environment available,NOT_TESTED,N/A,2026-12-06T21:11:34+05:30
+Q08,Apple Mail,Record actual rendering or NOT_TESTED with reason,No macOS/iOS Apple Mail client test environment available,NOT_TESTED,N/A,2026-12-06T21:11:34+05:30
+Q09,All three CTA destinations resolve,Pass,CTA_PAGES/reading.html; CTA_PAGES/math.html; CTA_PAGES/science.html all present and linked,Pass,newsletter.html,2026-12-06T21:11:34+05:30
+Q10,All five images load with descriptive alt,Pass,logo.png; hero.jpg; reading.jpg; math.jpg; science.jpg all present with exact alt text,Pass,newsletter.html,2026-12-06T21:11:34+05:30
+Q11,Inline CSS only; semantic content and presentation tables,Pass,100% inline CSS; role="presentation" tables; semantic h1/h2/p elements; no Flexbox/Grid,Pass,newsletter.html,2026-12-06T21:11:34+05:30
+Q12,HTML below 50KB; no deprecated tags or JavaScript,Pass,8283 bytes (8.09 KB); no deprecated tags; no JavaScript or external CSS,Pass,newsletter.html,2026-12-06T21:11:34+05:30
